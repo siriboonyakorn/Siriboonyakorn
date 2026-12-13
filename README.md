@@ -4,6 +4,15 @@
 
 I build tools for local AI and desktop automation. On my Arch Linux setup, I’m exploring how coding agents can keep track of unfinished work across long sessions.
 
+### My toolkit
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/toolkit-dark.svg">
+    <img src="./assets/toolkit-light.svg" width="378" alt="Python, C++, TypeScript, Node.js, GNU Bash, PowerShell, Git, Arch Linux, Hyprland, OpenCode, Ollama, Docker, Proxmox, Tailscale">
+  </picture>
+</p>
+
 ### Selected projects
 
 **[OpenCode Compactor](https://github.com/siriboonyakorn/OpenCode-Compactor)**<br>

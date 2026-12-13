@@ -21,7 +21,7 @@ An OpenCode plugin that uses a second local model to summarize older messages an
 **[Desktop Widgets](https://github.com/siriboonyakorn/desktop_widget)**<br>
 A Windows app launcher, dock, and set of customizable widgets built with PowerShell and WPF.
 
-**[Night Fall Land](https://github.com/siriboonyakorn/nightfall-land)**<br>
-A browser-based pixel-art puzzle adventure centered on exploration and discovery.
 
-[Explore all repositories](https://github.com/siriboonyakorn?tab=repositories)
+<p align="center">
+  <img src="./assets/wave.svg" width="100%" alt="Abstract moving wave">
+</p>

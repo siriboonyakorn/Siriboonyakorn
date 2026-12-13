@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 100" width="1000" height="100" role="img" aria-label="Abstract moving wave">
+  <style>
+    @keyframes flow { 0%,100% { transform: translateY(-7px); } 50% { transform: translateY(7px); } }
+    @media (prefers-reduced-motion: no-preference) { .wave { animation: flow 8s ease-in-out infinite; } }
+  </style>
+  <rect width="1000" height="100" fill="#000"/>
+  <g class="wave" fill="none" stroke="#fff" stroke-width="1">
+    <path opacity=".25" d="M0 72 C210 72 260 -12 500 50 S790 106 1000 27"/>
+    <path opacity=".4" d="M0 65 C210 65 260 -5 500 50 S790 99 1000 34"/>
+    <path opacity=".65" d="M0 58 C210 58 260 2 500 50 S790 92 1000 41"/>
+    <path opacity=".9" d="M0 51 C210 51 260 9 500 50 S790 85 1000 48"/>
+    <path opacity=".65" d="M0 44 C210 44 260 16 500 50 S790 78 1000 55"/>
+    <path opacity=".4" d="M0 37 C210 37 260 23 500 50 S790 71 1000 62"/>
+    <path opacity=".25" d="M0 30 C210 30 260 30 500 50 S790 64 1000 69"/>
+  </g>
+</svg>

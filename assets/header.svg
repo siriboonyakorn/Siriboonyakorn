@@ -1,1 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-labelledby="t d"><title id="t">Siriboonyakorn</title><desc id="d">Animated terminal-style banner: Siriboonyakorn, Independent Developer and Technology Enthusiast. Build. Experiment. Optimize. Learn.</desc><style>.m{font-family:'JetBrains Mono','Fira Code',SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace}@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}.cur{animation:blink 1.1s steps(1) infinite}@keyframes live{0%,100%{opacity:1}50%{opacity:.3}}@keyframes rise{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}.rise{animation:rise .6s ease-out both}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1013"/><stop offset="1" stop-color="#05080a"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#1793d1" stroke-opacity=".07"/></pattern><pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#fff" opacity=".03"/></pattern><radialGradient id="gb"><stop offset="0" stop-color="#1793d1" stop-opacity=".30"/><stop offset="1" stop-color="#1793d1" stop-opacity="0"/></radialGradient><radialGradient id="gg"><stop offset="0" stop-color="#00ff88" stop-opacity=".16"/><stop offset="1" stop-color="#00ff88" stop-opacity="0"/></radialGradient><linearGradient id="nm" gradientUnits="userSpaceOnUse" x1="60" y1="0" x2="560" y2="0" spreadMethod="reflect"><stop offset="0" stop-color="#00ff88"/><stop offset="1" stop-color="#1793d1"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1000 0" dur="7s" repeatCount="indefinite"/></linearGradient><linearGradient id="bd" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1000" y2="280"><stop offset="0" stop-color="#00ff88"/><stop offset=".3" stop-color="#1793d1"/><stop offset=".55" stop-color="#16222a"/><stop offset=".8" stop-color="#1793d1"/><stop offset="1" stop-color="#00ff88"/><animateTransform attributeName="gradientTransform" type="rotate" from="0 500.0 140.0" to="360 500.0 140.0" dur="9s" repeatCount="indefinite"/></linearGradient><clipPath id="cl"><rect x="1" y="1" width="998" height="278" rx="14"/></clipPath></defs><g clip-path="url(#cl)"><rect width="1000" height="280" fill="url(#bg)"/><rect width="1000" height="280" fill="url(#grid)"/><circle cx="900" cy="40" r="280" fill="url(#gb)"/><circle cx="60" cy="300" r="260" fill="url(#gg)"/><rect width="1000" height="280" fill="url(#scan)"/><rect width="1000" height="26" fill="#fff" opacity=".035"><animate attributeName="y" from="-26" to="280" dur="6s" repeatCount="indefinite"/></rect><g opacity=".26"><text class="m rise" style="animation-delay:0.40s" x="956" y="40" text-anchor="end" font-size="13"><tspan fill="#6f828c">[ </tspan><tspan fill="#00ff88">OK</tspan><tspan fill="#6f828c"> ] Reached target local-ai.target</tspan></text><text class="m rise" style="animation-delay:0.85s" x="956" y="59" text-anchor="end" font-size="13"><tspan fill="#6f828c">[ </tspan><tspan fill="#00ff88">OK</tspan><tspan fill="#6f828c"> ] Started agent-workflows.service</tspan></text><text class="m rise" style="animation-delay:1.30s" x="956" y="78" text-anchor="end" font-size="13"><tspan fill="#6f828c">[ </tspan><tspan fill="#00ff88">OK</tspan><tspan fill="#6f828c"> ] Started tailscaled.service</tspan></text><text class="m rise" style="animation-delay:1.75s" x="956" y="97" text-anchor="end" font-size="13"><tspan fill="#6f828c">[ </tspan><tspan fill="#00ff88">OK</tspan><tspan fill="#6f828c"> ] Reached target homelab.target</tspan></text></g></g><rect x="1" y="1" width="998" height="278" rx="14" fill="none" stroke="url(#bd)" stroke-width="2"/><text class="m" x="60" y="82" font-size="15"><tspan fill="#00ff88">siriboonyakorn</tspan><tspan fill="#6f828c">@</tspan><tspan fill="#1793d1">arch</tspan><tspan fill="#6f828c">:~$ </tspan><tspan fill="#d5e0e6">./start --profile</tspan></text><text class="m" x="58" y="164" font-size="80" font-weight="800" fill="url(#nm)" textLength="650" lengthAdjust="spacingAndGlyphs">Siriboonyakorn</text><text class="m" x="60" y="208" font-size="22" fill="#d5e0e6" textLength="594" lengthAdjust="spacing">Independent Developer &amp; Technology Enthusiast</text><text class="m" x="60" y="248" font-size="18" textLength="399.6" lengthAdjust="spacing"><tspan fill="#00ff88">&gt; </tspan><tspan fill="#6f828c">Build. Experiment. Optimize. Learn.</tspan></text><rect class="cur" x="466" y="233" width="10" height="19" fill="#00ff88"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-labelledby="name role">
+  <title id="name">Siriboonyakorn</title>
+  <desc id="role">Independent developer</desc>
+  <style>
+    @keyframes drift {
+      0%, 100% { transform: rotate(-4deg); }
+      50% { transform: rotate(4deg); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .ribbon {
+        transform-origin: 805px 125px;
+        animation: drift 12s ease-in-out infinite;
+      }
+    }
+  </style>
+  <defs>
+    <path id="strand" d="M 965 -105 C 940 70 531 13 805 125 S 670 180 645 355"/>
+    <g id="bundle">
+      <use href="#strand"/>
+      <use href="#strand" transform="rotate(1.5 805 125) translate(5 0)"/>
+      <use href="#strand" transform="rotate(3.0 805 125) translate(10 0)"/>
+      <use href="#strand" transform="rotate(4.5 805 125) translate(15 0)"/>
+    </g>
+  </defs>
+  <rect width="1000" height="250" fill="#000"/>
+  <g class="ribbon" fill="none" stroke="#fff" stroke-width="1.5">
+    <use href="#bundle" transform="rotate(-18 805 125) translate(-60 0)" opacity=".35"/>
+    <use href="#bundle" transform="rotate(-12 805 125) translate(-40 0)" opacity=".55"/>
+    <use href="#bundle" transform="rotate(-6 805 125) translate(-20 0)" opacity=".75"/>
+    <use href="#bundle" opacity=".95"/>
+    <use href="#bundle" transform="rotate(6 805 125) translate(20 0)" opacity=".8"/>
+    <use href="#bundle" transform="rotate(12 805 125) translate(40 0)" opacity=".6"/>
+    <use href="#bundle" transform="rotate(18 805 125) translate(60 0)" opacity=".4"/>
+  </g>
+  <g font-family="Arial, 'Liberation Sans', sans-serif">
+    <text x="48" y="126" font-size="76" font-weight="700" letter-spacing="-3.6" textLength="506" lengthAdjust="spacingAndGlyphs" fill="#fff">Siriboonyakorn</text>
+    <text x="52" y="181" font-size="34" letter-spacing="-.8" fill="#ccc">Independent developer</text>
+  </g>
+</svg>
